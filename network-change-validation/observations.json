@@ -1,0 +1,5 @@
+{
+  "staff receives DHCP lease": true,
+  "staff signs in through RADIUS": false,
+  "student can reach administration service": false
+}

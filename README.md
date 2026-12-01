@@ -17,6 +17,14 @@ I keep networks, servers and business systems running across education and drill
 | Systems and continuity | Support Windows Server, VMware and Hyper-V workloads, Synology storage and backups, and MariaDB/MySQL-backed services. |
 | IT operations | Troubleshoot end-to-end incidents, coordinate suppliers and technology changes, and support ERP and end users in education and drilling. |
 
+## Featured work samples
+
+| Hiring area | Project | What it demonstrates |
+| --- | --- | --- |
+| Network engineering | [Network change validation](network-change-validation/) | Use DHCP, RADIUS and segmentation checks to decide when to accept, hold or roll back a change. |
+| Infrastructure and continuity | [ERP restore exercise](recovery-exercise/) | Measure recovery time and data loss against agreed targets and document corrective action. |
+| IT operations leadership | [IT service operations review](service-operations-review/) | Turn incident SLAs, supplier response and recovery findings into decisions with named owners. |
+
 ## Explore the projects
 
 These portfolio labs use synthetic data. Each shows the inputs, its checks or calculations, and how to reproduce the output.

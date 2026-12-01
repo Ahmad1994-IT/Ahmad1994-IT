@@ -1,0 +1,8 @@
+{
+  "interruption": "2026-01-12T09:00:00+00:00",
+  "validated_restore": "2026-01-12T09:38:00+00:00",
+  "recovered_data_as_of": "2026-01-12T08:35:00+00:00",
+  "rto_minutes": 45,
+  "rpo_minutes": 15,
+  "business_validation_passed": true
+}
