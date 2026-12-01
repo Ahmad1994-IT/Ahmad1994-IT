@@ -1,9 +1,6 @@
 # Network Configuration Drift Checker — Cisco-style Offline Lab
 
-**Learning links:** CCNA, CCNP Enterprise, Cisco Network Automation, Python scripting.
-
-## Scenario
-A network lead wants a repeatable pre-change review for management-plane configuration and switching controls. The code parses **small synthetic, IOS-like config extracts** and compares them to an illustrative baseline.
+Before a switch change, I want to know which settings have drifted from the approved baseline. This tool reviews small, fictional Cisco-style configuration extracts. I built it to practise turning a manual review into a repeatable check.
 
 ## What it checks
 - Explicit SSH version 2 and SSH-only VTY transport

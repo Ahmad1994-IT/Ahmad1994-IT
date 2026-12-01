@@ -1,9 +1,6 @@
 # IT Operations KPI Reporting — Power BI Data Model & Validation
 
-**Learning links:** Microsoft Power BI Data Analyst, ITIL 4 service management, business analytics and IT leadership.
-
-## Management question
-How would an IT manager demonstrate service performance and budget stewardship in one monthly review?
+In a monthly IT review, I want to see service performance and spend together. This example uses fictional figures, Power BI measures and a Python check so a reviewer can follow where the numbers come from.
 
 ## What is provided
 - [`sample_monthly_kpis.csv`](sample_monthly_kpis.csv): **synthetic** monthly service data in AUD.

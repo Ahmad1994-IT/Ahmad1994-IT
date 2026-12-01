@@ -1,6 +1,6 @@
 # Backup & Disaster Recovery Readiness Checker
 
-**Goal:** Evaluate a fictional backup catalogue for recovery point and recovery time readiness and overdue restore testing.
+A backup report tells me when a job ran. For a recovery review, I also want to know when someone last tested a restore and whether the recorded recovery targets are achievable. This checker reads a fictional backup catalogue.
 
 ```bash
 python check.py sample_backups.json

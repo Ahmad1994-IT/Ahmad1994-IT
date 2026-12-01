@@ -2,7 +2,7 @@
 
 [Back to portfolio](../README.md)
 
-A runnable example of a school workflow using Python 3.11 and SQLite. A teacher publishes an assignment, an enrolled student submits and revises an answer, and the teacher sees which students have submitted. Tests verify class ownership and enrolment checks.
+I built this small Python and SQLite demo around a familiar school workflow. A teacher sets an assignment, an enrolled student submits or revises their work, and the teacher can see who still needs to submit. The tests cover who can publish, submit and view the class report.
 
 ```sh
 python3 lms.py

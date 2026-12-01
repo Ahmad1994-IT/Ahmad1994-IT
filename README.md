@@ -2,13 +2,13 @@
 
 **IT infrastructure, network operations and service delivery**
 
-I keep networks, servers and business systems running across education and drilling environments. My work spans Cisco switching, secure Wi-Fi, Windows Server and Active Directory, firewall policy, virtualisation, and user support. I coordinate changes with leadership and suppliers and document how services are configured and supported.
+I’m Ahmad Amin. I work in IT infrastructure and operations, with experience in schools and drilling operations. At school, I look after the networks, Wi-Fi and Windows services that staff and students rely on. I also support the school ERP and coordinate changes with suppliers and school leadership.
 
 **Based in Sharjah, UAE · Open to relocating to Australia · Employer sponsorship required**
 
 [Professional experience](profile/experience.md) · [Find evidence by role](profile/role-evidence.md) · [Professional development](profile/certificates.md) · [Lab outputs](DEMO_OUTPUT.md)
 
-## What I do in production
+## What I look after at work
 
 | Area | Work experience |
 | --- | --- |
@@ -17,7 +17,7 @@ I keep networks, servers and business systems running across education and drill
 | Systems and continuity | Support Windows Server, VMware and Hyper-V workloads, Synology storage and backups, and MariaDB/MySQL-backed services. |
 | IT operations | Troubleshoot end-to-end incidents, coordinate suppliers and technology changes, and support ERP and end users in education and drilling. |
 
-## Featured work samples
+## Start with these projects
 
 | Hiring area | Project | What it demonstrates |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ I keep networks, servers and business systems running across education and drill
 
 ## Explore the projects
 
-These portfolio labs use synthetic data. Each shows the inputs, its checks or calculations, and how to reproduce the output.
+I built these examples around the kinds of problems I work on. They use fictional data, and each project shows how to try it or review the results.
 
 | Project | Evidence you can review |
 | --- | --- |
@@ -40,4 +40,4 @@ These portfolio labs use synthetic data. Each shows the inputs, its checks or ca
 | [IT operations governance](it-operations-governance/) | Review a 90-day plan, change controls, a risk register and an incident review template. |
 | [Azure governance](azure-governance-audit/) and [endpoint compliance](endpoint-compliance-audit/) | Review controls for cloud inventory and endpoint compliance using offline sample exports. |
 
-For hiring enquiries, please use the contact details in my application.
+If you’re reviewing my application, I’m happy to walk you through any of these projects.

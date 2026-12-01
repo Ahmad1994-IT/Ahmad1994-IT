@@ -1,6 +1,6 @@
-# Lab demonstration — expected flagged findings
+# What the project tools report
 
-These are command-line results from deliberately flawed **synthetic datasets**. Risk findings are intentional; do not mistake them for real-world employer security events.
+I used fictional inputs with known problems so you can see what the tools report when something needs attention.
 
 ## network-policy-audit
 

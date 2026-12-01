@@ -2,7 +2,7 @@
 
 [Back to portfolio](../README.md)
 
-A rehearsal for a staged VLAN and wireless access change. The Python tool compares recorded checks against an approved baseline and reports **ACCEPT**, **HOLD** or **ROLLBACK** for the operator. It processes local JSON and makes no network connections or configuration changes.
+After a VLAN or Wi-Fi change, getting a DHCP lease is only one check. Staff still need to sign in, students need the learning portal, and administration traffic needs to stay separate. This local Python demo uses recorded results to show when I’d accept, hold or roll back the change.
 
 ```sh
 python3 check.py baseline.json observations.json

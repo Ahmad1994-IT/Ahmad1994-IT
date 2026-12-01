@@ -6,6 +6,8 @@
 
 **Computer Network Analyst · May 2020–present**
 
+My day-to-day work covers both the school network and the services people use over it. When users lose access, I can trace the problem across Wi-Fi, switching, the firewall and Windows services.
+
 - Maintain Cisco switches, Grandstream Wi-Fi and VLANs for staff, students and administration.
 - Configure SonicWall firewall rules, NAT, web and application controls. Investigate connectivity incidents across firewall, switching, wireless and Windows services.
 - Administer Active Directory, DNS, DHCP and RADIUS-integrated captive portal authentication.

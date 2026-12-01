@@ -1,6 +1,6 @@
 # Network Zone Policy Audit — Enterprise Segmentation Reference Lab
 
-**Goal:** Review a synthetic multi-zone firewall rule set and flag insecure or ambiguous access before a change window.
+Working with staff, student and administration VLANs made me pay attention to what crosses each boundary. This demo reviews a fictional firewall rule set and flags access I’d want to question before a change window.
 
 ## Design
 

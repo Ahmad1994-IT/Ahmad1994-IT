@@ -2,7 +2,7 @@
 
 [Back to profile](../README.md) · [Training-to-project map](../CERTIFICATE_TO_PROJECT_MAP.md)
 
-155 completion records from my certificate archive. This catalogue covers courses, exam preparation, specializations and professional certificate programs. Certificate copies are available on request.
+Here are 155 courses, specialisations, exam preparation programmes and professional certificate programmes I’ve completed. I can share copies on request.
 
 ## Programs and specializations
 

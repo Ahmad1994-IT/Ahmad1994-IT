@@ -2,7 +2,7 @@
 
 [Back to portfolio](../README.md)
 
-A worked management briefing using a fictional month of service data. It shows how I would turn infrastructure incidents, supplier performance and recovery test findings into decisions for a leadership meeting.
+This is how I’d run a monthly review with IT leadership. I used a fictional month of incident, supplier and recovery data to show what I’d raise, who I’d ask to act, and what I’d check at the next meeting.
 
 | Measure | Evidence | Assessment |
 | --- | --- | --- |

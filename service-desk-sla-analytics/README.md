@@ -1,6 +1,6 @@
 # IT Service Desk — SLA Performance Analytics Lab
 
-**Goal:** Parse sample incident tickets and calculate objective response and resolution SLA compliance and basic MTTR reporting.
+I’d use this report in a service desk review to answer three questions. Did we respond on time? Did we resolve tickets on time? How long did resolution generally take? Run it against the sample tickets to see the calculations.
 
 ```bash
 python report.py sample_tickets.csv

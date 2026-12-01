@@ -1,9 +1,6 @@
 # Endpoint Compliance Audit — Intune-inspired Offline Lab
 
-**Learning links:** Microsoft 365 administration, endpoint/MD-102 learning, Microsoft Entra identity, endpoint security.
-
-## Scenario
-An IT operations team must review fleet compliance before closing the monthly service review. This Python utility reads **fictional device exports** and highlights security and life-cycle gaps.
+I built this to practise reviewing an Intune-style device export. It uses fictional records to show which devices I’d look at first and what I’d ask the support team to verify.
 
 ## Checks
 - Device managed and compliant flags

@@ -1,8 +1,10 @@
-# Portfolio evidence by role
+# Projects by role
 
 [Back to profile](../README.md)
 
-| Target role | Relevant production experience | Portfolio examples |
+If you’re reviewing my application, start with the row closest to the role.
+
+| Role | What I’ve worked on | Projects to look at |
 | --- | --- | --- |
 | Network Engineer or Network Team Lead | Cisco switching, VLAN segmentation, Grandstream wireless, SonicWall, DHCP and RADIUS | [Network change validation](../network-change-validation/), [Cisco configuration review](../cisco-config-drift/) and [network policy audit](../network-policy-audit/) |
 | Systems Administrator or Infrastructure Engineer | Windows Server, AD, DNS, DHCP, virtualisation and Synology backups | [ERP restore exercise](../recovery-exercise/), [Identity access audit](../identity-security-audit/) and [backup readiness](../backup-dr-readiness/) |

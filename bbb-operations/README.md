@@ -2,7 +2,7 @@
 
 [Back to portfolio](../README.md)
 
-In my school learning system work, the meeting API could create a meeting while users still had trouble joining the HTML5 client. This lab reproduces the decision an operator faces in that situation using fictional observations captured as JSON.
+While working on the school learning system, I could create a BigBlueButton meeting through the API, but users still had trouble joining in the browser. I built this lab around that gap. It uses fictional observations to show where I’d look next.
 
 ```sh
 python3 check.py join-failure.json

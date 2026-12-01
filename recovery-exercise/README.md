@@ -2,7 +2,7 @@
 
 [Back to portfolio](../README.md)
 
-A fictional school ERP recovery exercise based on the types of virtualised systems, databases and backups I support. The Python tool compares measured recovery time and recoverable data loss with the exercise targets.
+When I review a restore, I want two answers. How long did it take to get the service back, and how much data would users have to re-enter? This fictional school ERP exercise measures both.
 
 ```sh
 python3 measure.py exercise.json

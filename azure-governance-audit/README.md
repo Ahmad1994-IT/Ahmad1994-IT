@@ -1,9 +1,6 @@
 # Azure-style Resource Governance Audit — Offline Lab
 
-**Learning links:** Azure administration (AZ-104), Azure architecture (AZ-305), cloud security and risk governance.
-
-## Business problem
-A technology manager needs a repeatable way to review whether cloud assets follow a minimum control baseline before a change is approved. This project implements a small **offline inventory assessment**, not a live Azure assessment or an Azure Policy replacement.
+I built this after studying Azure administration and architecture. It shows how I’d review an exported inventory against a set of agreed controls. The demo uses fictional resources and runs locally.
 
 ## Evidence
 - [`audit.py`](audit.py) inspects a **synthetic**, Azure-style JSON inventory.

@@ -1,6 +1,6 @@
-# From Learning to Demonstrable Work
+# How I’ve used what I’ve learned
 
-This table maps completed programs and areas of professional development to GitHub evidence. The portfolio **does not equate course completion with passing protected vendor/professional certification exams**. Exact credentials can be checked in an independently maintained certificate register when requested.
+Here’s where my training connects to the projects in this portfolio, along with ideas for taking each exercise further.
 
 | Learning program / skill area | Portfolio project(s) | Evidence available today | Stronger optional next step |
 |---|---|---|---|

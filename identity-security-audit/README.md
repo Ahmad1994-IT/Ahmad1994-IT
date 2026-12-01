@@ -1,8 +1,6 @@
 # Identity Security Audit — Synthetic AD / Entra-style Export
 
-**Goal:** Review a CSV export of hypothetical users and identify high-value lifecycle and privileged-access remediation candidates.
-
-Checks include terminated-but-enabled accounts, enabled privileged accounts lacking MFA, stale enabled accounts (90+ days), duplicate IDs and incomplete status fields.
+When I review an account export, I look first for access that should already have been removed and privileged accounts missing MFA. This demo uses fictional AD and Entra-style data and also checks stale accounts, duplicate IDs and incomplete records.
 
 ```bash
 python audit.py sample_users.csv

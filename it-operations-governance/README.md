@@ -1,6 +1,6 @@
 # IT Operations Governance — Leadership Artifact Pack
 
-A small, **illustrative** management toolkit for employers evaluating IT operations and service-management judgement. These are blank or demonstration templates, **not records of a real employer engagement**.
+These are the documents I’d reach for when taking over an IT service. They show how I’d plan the first 90 days, review changes and follow up after incidents. The examples use fictional scenarios.
 
 | Document | Purpose |
 |---|---|

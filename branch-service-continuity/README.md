@@ -2,9 +2,7 @@
 
 [Back to portfolio](../README.md)
 
-A fictional branch loses its primary WAN path. The service desk collects separate observations for DNS, ERP and staff sign-in. This exercise draws on my experience supporting multi-site connectivity and ERP services in drilling operations.
-
-Run the offline exercise with Python.
+This exercise draws on my experience supporting multi-site connectivity and ERP in drilling operations. In the fictional outage, DNS comes back over the backup link while ERP is still down and staff sign-in still needs a test. Here’s how I’d hand that over.
 
 ```sh
 python3 review.py observations.csv
