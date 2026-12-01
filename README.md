@@ -23,6 +23,8 @@ These portfolio labs use synthetic data. Each shows the inputs, its checks or ca
 
 | Project | Evidence you can review |
 | --- | --- |
+| [School LMS workflow](school-lms/) | Run a teacher-to-student assignment workflow and review the Nginx/PHP-FPM deployment case study. |
+| [BigBlueButton operations lab](bbb-operations/) | Diagnose a successful meeting API call followed by a failed browser join. |
 | [Cisco configuration review](cisco-config-drift/) and [network policy audit](network-policy-audit/) | Check baseline drift and review traffic rules between network zones. |
 | [Backup readiness](backup-dr-readiness/) and [identity access audit](identity-security-audit/) | Flag recovery gaps and review exported identity records. |
 | [Service desk SLA analytics](service-desk-sla-analytics/) and [Power BI reporting](powerbi-it-operations-kpis/) | Review ticket trends, service targets and management reporting. |
