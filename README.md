@@ -24,6 +24,7 @@ I keep networks, servers and business systems running across education and drill
 | Network engineering | [Network change validation](network-change-validation/) | Use DHCP, RADIUS and segmentation checks to decide when to accept, hold or roll back a change. |
 | Infrastructure and continuity | [ERP restore exercise](recovery-exercise/) | Measure recovery time and data loss against agreed targets and document corrective action. |
 | IT operations leadership | [IT service operations review](service-operations-review/) | Turn incident SLAs, supplier response and recovery findings into decisions with named owners. |
+| Multi-site infrastructure | [Branch-site service continuity](branch-service-continuity/) | Validate DNS, ERP and staff sign-in after a primary WAN outage. |
 
 ## Explore the projects
 

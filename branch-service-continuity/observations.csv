@@ -1,0 +1,6 @@
+service,route,state
+DNS,primary,down
+DNS,backup,up
+ERP,primary,down
+ERP,backup,down
+Staff sign-in,primary,down
