@@ -1,0 +1,11 @@
+// Table name in Power BI: ServiceKpis
+// Import sample_monthly_kpis.csv as ServiceKpis and set numeric data types.
+Total Tickets = SUM(ServiceKpis[tickets])
+SLA Breaches = SUM(ServiceKpis[sla_breaches])
+SLA Compliance % = DIVIDE([Total Tickets] - [SLA Breaches], [Total Tickets])
+Scheduled Minutes = SUM(ServiceKpis[scheduled_minutes])
+Downtime Minutes = SUM(ServiceKpis[downtime_minutes])
+Availability % = DIVIDE([Scheduled Minutes] - [Downtime Minutes], [Scheduled Minutes])
+Actual Cost AUD = SUM(ServiceKpis[actual_cost_aud])
+Budget Cost AUD = SUM(ServiceKpis[budget_cost_aud])
+Cost Variance AUD = [Actual Cost AUD] - [Budget Cost AUD]

@@ -1,0 +1,3 @@
+device_id,device_name,last_checkin_utc,managed,compliant,encrypted,protection_enabled,owner_status
+DEV-101,LAB-LAPTOP-01,2026-11-16T09:00:00Z,true,true,true,true,active
+DEV-102,LAB-LAPTOP-02,2026-11-14T09:00:00Z,true,true,true,true,active

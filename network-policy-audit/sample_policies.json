@@ -1,0 +1,16 @@
+{
+  "default_action": "deny",
+  "zones": {
+    "admin": "10.50.10.0/24",
+    "staff": "10.50.20.0/24",
+    "student": "10.50.30.0/24",
+    "guest": "10.50.40.0/24",
+    "app_servers": "10.50.50.0/24"
+  },
+  "rules": [
+    {"id": "R-001", "source": "staff", "destination": "app_servers", "protocol": "tcp", "port": 443, "action": "allow", "reason": "Staff HTTPS application"},
+    {"id": "R-002", "source": "admin", "destination": "app_servers", "protocol": "tcp", "port": 3389, "action": "allow", "reason": "Admin remote management via approved access path"},
+    {"id": "R-003", "source": "student", "destination": "admin", "protocol": "any", "port": "any", "action": "deny", "reason": "Block access to administrative network"},
+    {"id": "R-004", "source": "guest", "destination": "admin", "protocol": "any", "port": "any", "action": "deny", "reason": "Guest isolation"}
+  ]
+}

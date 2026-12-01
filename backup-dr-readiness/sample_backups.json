@@ -1,0 +1,8 @@
+{
+  "evaluated_at": "2026-11-17T00:00:00+00:00",
+  "systems": [
+    {"name":"Demo ERP", "last_backup_at":"2026-11-16T22:00:00+00:00", "rpo_hours":24, "rto_hours":8, "last_restore_test_at":"2026-10-17T00:00:00+00:00", "restore_test_success":true, "observed_restore_hours":3.5},
+    {"name":"Demo File Share", "last_backup_at":"2026-11-16T20:00:00+00:00", "rpo_hours":24, "rto_hours":12, "last_restore_test_at":"2026-10-01T00:00:00+00:00", "restore_test_success":true, "observed_restore_hours":4},
+    {"name":"Demo Directory Service", "last_backup_at":"2026-11-16T23:00:00+00:00", "rpo_hours":12, "rto_hours":4, "last_restore_test_at":"2026-11-01T00:00:00+00:00", "restore_test_success":true, "observed_restore_hours":2}
+  ]
+}

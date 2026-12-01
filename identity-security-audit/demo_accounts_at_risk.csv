@@ -1,0 +1,4 @@
+user_id,display_name,department,status,enabled,privileged,mfa_enabled,last_signin_days
+U001,Sample Administrator,IT,active,true,true,false,3
+U002,Sample Former Employee,Operations,terminated,true,false,false,200
+U003,Sample Dormant User,Education,active,true,false,true,150

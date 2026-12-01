@@ -1,0 +1,19 @@
+hostname LAB-SW-01
+ip ssh version 2
+no ip http server
+!
+line vty 0 4
+ transport input ssh
+ login local
+!
+interface GigabitEthernet0/1
+ description lab-workstation
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet0/24
+ description lab-uplink
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30
+!

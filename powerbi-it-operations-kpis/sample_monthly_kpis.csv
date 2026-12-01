@@ -1,0 +1,7 @@
+month,service,tickets,sla_breaches,scheduled_minutes,downtime_minutes,actual_cost_aud,budget_cost_aud
+2026-08,Core Network,120,5,44640,35,12100,12500
+2026-09,Core Network,126,3,43200,22,12700,12500
+2026-10,Core Network,118,2,44640,15,12500,12500
+2026-08,Identity Services,90,3,44640,28,7800,8000
+2026-09,Identity Services,88,4,43200,50,8200,8000
+2026-10,Identity Services,96,1,44640,10,7950,8000

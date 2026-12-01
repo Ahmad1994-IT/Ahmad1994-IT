@@ -1,0 +1,7 @@
+user_id,display_name,department,status,enabled,privileged,mfa_enabled,last_signin_days
+U001,Sample Admin,IT,active,true,true,true,2
+U002,Sample Teacher,Education,active,true,false,true,5
+U003,Sample Analyst,Operations,active,true,false,true,18
+U004,Sample Former User,Finance,terminated,false,false,false,180
+U005,Sample Service User,IT,active,false,false,false,0
+U006,Sample Reception,Operations,active,true,false,false,25

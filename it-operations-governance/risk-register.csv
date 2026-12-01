@@ -1,0 +1,5 @@
+risk_id,risk_description,category,likelihood_1_to_5,impact_1_to_5,inherent_score,proposed_control,owner,status
+R001,Privileged account without verified MFA,Identity,3,5,15,Privileged access review and conditional access assessment,Identity Lead,Example only
+R002,No recent documented restore test,Continuity,3,5,15,Schedule scoped restoration drill and record RTO evidence,Infrastructure Lead,Example only
+R003,Unreviewed inter-VLAN access rule,Network,3,4,12,Policy recertification and rule justification,Network Lead,Example only
+R004,Repeated P2 application incidents,Service,4,3,12,Problem management and RCA with product owner,Service Delivery Lead,Example only

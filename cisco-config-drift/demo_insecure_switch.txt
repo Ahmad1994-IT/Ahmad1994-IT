@@ -1,0 +1,16 @@
+hostname LAB-SW-RISK
+ip http server
+!
+line vty 0 4
+ transport input all
+ login local
+!
+interface GigabitEthernet0/1
+ description unprotected-user-port
+ switchport mode access
+ switchport access vlan 20
+!
+interface GigabitEthernet0/24
+ description unrestricted-trunk
+ switchport mode trunk
+!

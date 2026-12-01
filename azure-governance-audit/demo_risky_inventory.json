@@ -1,0 +1,52 @@
+{
+  "resources": [
+    {
+      "id": "st-risk-01",
+      "type": "storage",
+      "tags": {
+        "environment": "lab"
+      },
+      "public_access": true,
+      "encryption_at_rest": false,
+      "minimum_tls": "1.0"
+    },
+    {
+      "id": "nsg-risk-01",
+      "type": "network_security_group",
+      "tags": {
+        "owner": "IT Operations",
+        "environment": "lab",
+        "cost_center": "ICT-100"
+      },
+      "inbound_rules": [
+        {
+          "access": "Allow",
+          "source": "0.0.0.0/0",
+          "destination_port": "3389"
+        }
+      ]
+    },
+    {
+      "id": "vm-risk-01",
+      "type": "virtual_machine",
+      "tags": {
+        "owner": "IT Operations",
+        "environment": "lab",
+        "cost_center": "ICT-100"
+      },
+      "backup_enabled": false,
+      "monitoring_enabled": false
+    },
+    {
+      "id": "rbac-risk-01",
+      "type": "role_assignment",
+      "tags": {
+        "owner": "IT Operations",
+        "environment": "lab",
+        "cost_center": "ICT-100"
+      },
+      "role": "Owner",
+      "scope": "/"
+    }
+  ]
+}

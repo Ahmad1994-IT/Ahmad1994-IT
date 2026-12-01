@@ -1,0 +1,54 @@
+{
+  "resources": [
+    {
+      "id": "st-example-01",
+      "type": "storage",
+      "tags": {
+        "owner": "IT Operations",
+        "environment": "lab",
+        "cost_center": "ICT-100"
+      },
+      "public_access": false,
+      "encryption_at_rest": true,
+      "minimum_tls": "1.2"
+    },
+    {
+      "id": "nsg-example-01",
+      "type": "network_security_group",
+      "tags": {
+        "owner": "IT Operations",
+        "environment": "lab",
+        "cost_center": "ICT-100"
+      },
+      "inbound_rules": [
+        {
+          "access": "Allow",
+          "source": "10.20.30.0/24",
+          "destination_port": "22"
+        }
+      ]
+    },
+    {
+      "id": "vm-example-01",
+      "type": "virtual_machine",
+      "tags": {
+        "owner": "IT Operations",
+        "environment": "lab",
+        "cost_center": "ICT-100"
+      },
+      "backup_enabled": true,
+      "monitoring_enabled": true
+    },
+    {
+      "id": "rbac-example-01",
+      "type": "role_assignment",
+      "tags": {
+        "owner": "IT Operations",
+        "environment": "lab",
+        "cost_center": "ICT-100"
+      },
+      "role": "Reader",
+      "scope": "/subscriptions/example-lab/resourceGroups/rg-operations"
+    }
+  ]
+}

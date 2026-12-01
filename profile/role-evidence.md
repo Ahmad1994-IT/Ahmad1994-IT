@@ -1,0 +1,13 @@
+# Portfolio evidence by role
+
+[Back to profile](../README.md)
+
+| Target role | Relevant production experience | Portfolio examples |
+| --- | --- | --- |
+| Network Engineer or Network Team Lead | Cisco switching, VLAN segmentation, Grandstream wireless, SonicWall, DHCP and RADIUS | [Cisco configuration review](../cisco-config-drift/) and [network policy audit](../network-policy-audit/) |
+| Systems Administrator or Infrastructure Engineer | Windows Server, AD, DNS, DHCP, virtualisation and Synology backups | [Identity access audit](../identity-security-audit/) and [backup readiness](../backup-dr-readiness/) |
+| IT Operations Manager or Head of IT | Daily service ownership, incident resolution, supplier coordination, and support across infrastructure and business applications | [90-day operations plan and service review](../it-operations-governance/) and [KPI reporting](../powerbi-it-operations-kpis/) |
+| IT Service Delivery or Support Manager | User support, restoration of services, documentation and stakeholder coordination | [SLA analytics](../service-desk-sla-analytics/) and [incident and change management](../it-operations-governance/) |
+| Endpoint or cloud infrastructure roles | Windows infrastructure, identity and access, virtualised services, and related Azure and endpoint training | [Azure governance](../azure-governance-audit/) and [endpoint compliance](../endpoint-compliance-audit/) |
+| Education and business systems roles | School ERP, MySQL/MariaDB, school staff support, and secure student and staff connectivity | [Network policy audit](../network-policy-audit/) and [service operations](../service-desk-sla-analytics/) |
+| Mining and industrial IT | Drilling-sector IT support, business system continuity, user connectivity and infrastructure troubleshooting | [Backup readiness](../backup-dr-readiness/) and [operations risk register](../it-operations-governance/) |
