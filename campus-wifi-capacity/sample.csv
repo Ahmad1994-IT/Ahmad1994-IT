@@ -1,0 +1,4 @@
+zone,clients,client_limit,mbps,mbps_limit
+Library,38,60,72,120
+Classroom,48,60,112,100
+Staff,44,50,55,100
