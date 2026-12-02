@@ -26,6 +26,13 @@ I’m Ahmad Amin. I work in IT infrastructure and operations, with experience in
 | IT operations leadership | [IT service operations review](service-operations-review/) | Turn incident SLAs, supplier response and recovery findings into decisions with named owners. |
 | Multi-site infrastructure | [Branch-site service continuity](branch-service-continuity/) | Validate DNS, ERP and staff sign-in after a primary WAN outage. |
 
+## Two more examples from school IT
+
+| Project | What I’d look at |
+| --- | --- |
+| [Campus Wi-Fi capacity](campus-wifi-capacity/) | Find where busy-period demand approaches client or bandwidth limits before recommending an upgrade. |
+| [Supplier handover exercise](supplier-handover/) | Decide what can go live, who owns each service and what would delay sign-off. |
+
 ## Explore the projects
 
 I built these examples around the kinds of problems I work on. They use fictional data, and each project shows how to try it or review the results.
